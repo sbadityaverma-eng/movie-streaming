@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Dekh Le Bhai - Premium Movie Streaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Movie Dekh Le Bhai</div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search for movies...">
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero">
+            <h1>Unlimited Movies, TV Shows, and More.</h1>
+            <p>Watch anywhere. Cancel anytime.</p>
+        </section>
+
+        <section class="movie-grid" id="movieGrid">
+            <!-- Movie cards will be dynamically injected here -->
+        </section>
+    </main>
+
+    <!-- Video Player Modal -->
+    <div id="videoModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2 id="modalMovieTitle">Movie Title</h2>
+            <div class="video-container" id="videoContainer">
+                <!-- YouTube iframe will be injected here -->
+            </div>
+            <div class="modal-actions">
+                <a id="downloadBtn" href="" download class="btn-primary">Download Movie</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
